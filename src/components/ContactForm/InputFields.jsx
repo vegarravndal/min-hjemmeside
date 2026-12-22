@@ -15,7 +15,7 @@ export const InputField = ({
       {children && (
         <label
           htmlFor={name}
-          className="mb-2 block font-semibold text-slate-200"
+          className="mb-2 block font-semibold text-stone-700"
         >
           {children}
         </label>
@@ -30,7 +30,7 @@ export const InputField = ({
         onChange={onChange}
         required
         rows={type === "textarea" ? 4 : undefined}
-        className="w-full rounded-xl border border-white/10 bg-slate-950/70 px-4 py-3 text-slate-100 shadow-sm transition placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-cyan-300"
+        className="w-full rounded-xl border border-stone-300 bg-white px-4 py-3 text-stone-900 shadow-sm transition placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-orange-400"
       />
     </div>
   );

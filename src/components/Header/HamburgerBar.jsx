@@ -40,18 +40,18 @@ const HamburgerBar = ({ scrollToSection, toggleMenu, menuOpen }) => {
         ref={buttonRef}
         onClick={toggleMenu}
         aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
-        className="flex items-center justify-center text-slate-100"
+        className="flex items-center justify-center text-stone-800"
       >
-        <GiHamburgerMenu aria-hidden="true" className="h-10 w-10 text-cyan-300" />
+        <GiHamburgerMenu aria-hidden="true" className="h-10 w-10 text-orange-600" />
       </button>
 
       {menuOpen && (
         <div
           ref={menuRef}
-          className="fixed left-0 right-0 top-[64px] z-50 w-full border-b border-white/10 bg-slate-950/95 p-6 text-white shadow-xl shadow-black/30 backdrop-blur-xl md:hidden"
+          className="fixed left-0 right-0 top-[76px] z-50 w-full border-b border-stone-200 bg-[#fbfaf8]/95 p-6 text-stone-800 shadow-xl shadow-stone-900/10 backdrop-blur-xl md:hidden"
         >
           <button onClick={toggleMenu} className="absolute right-4 top-4">
-            <IoCloseSharp aria-hidden="true" className="h-10 w-10 text-cyan-300" />
+            <IoCloseSharp aria-hidden="true" className="h-10 w-10 text-orange-600" />
           </button>
 
           <nav className="flex flex-col gap-6 mt-12">

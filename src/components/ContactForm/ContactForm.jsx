@@ -31,12 +31,12 @@ const ContactForm = ({ headerHeight = 16 }) => {
   return (
     <section
       id="contact"
-      className="section bg-white-section px-4 py-12 md:px-12"
+      className="section bg-mint-section px-4 py-16 md:px-12"
       style={{ scrollMarginTop: `${headerHeight}px` }}
     >
       <div className="max-w-3xl mx-auto text-center">
 
-        <h2 className="mb-10 text-3xl font-medium text-white">
+        <h2 className="mb-10 text-3xl font-medium text-stone-900">
           Contact Me
         </h2>
 
@@ -66,7 +66,7 @@ const ContactForm = ({ headerHeight = 16 }) => {
           />
 
           {status && (
-            <p role="status" aria-live="polite" className="text-sm text-slate-300">
+            <p role="status" aria-live="polite" className="text-sm text-stone-700">
               {status}
             </p>
           )}
@@ -74,7 +74,7 @@ const ContactForm = ({ headerHeight = 16 }) => {
           <button
             type="submit"
             disabled={isSubmitting}
-            className="rounded-full bg-cyan-300 px-6 py-3 font-semibold text-slate-950 transition hover:bg-cyan-200 disabled:cursor-not-allowed disabled:opacity-60"
+            className="rounded-full bg-orange-500 px-6 py-3 font-semibold text-white transition hover:bg-orange-600 disabled:cursor-not-allowed disabled:opacity-60"
           >
             {isSubmitting ? "Sending..." : "Send Message"}
           </button>
